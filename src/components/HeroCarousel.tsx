@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import heroSalad1 from '@/assets/hero-salad-1.jpg';
 import heroSalad2 from '@/assets/hero-salad-2.jpg';
@@ -61,9 +62,11 @@ const HeroCarousel = () => {
         <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light mb-6 sm:mb-8 tracking-tight">
           {slides[currentSlide].title}
         </h2>
-        <button className="bg-hero-lime text-foreground px-8 sm:px-10 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm uppercase tracking-wide hover:opacity-90 transition-opacity">
-          {slides[currentSlide].cta}
-        </button>
+        <Link to="/order">
+          <button className="bg-hero-lime text-foreground px-8 sm:px-10 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm uppercase tracking-wide hover:opacity-90 transition-opacity">
+            {slides[currentSlide].cta}
+          </button>
+        </Link>
       </div>
 
       <div className="absolute top-16 sm:top-20 right-4 sm:right-8 z-10 flex gap-2 sm:gap-3">

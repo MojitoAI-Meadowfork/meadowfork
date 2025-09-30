@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import saladSpringMeadow from '@/assets/salad-spring-meadow.jpg';
 import saladValleyVerde from '@/assets/salad-valley-verde.jpg';
@@ -117,32 +118,34 @@ const MenuSection = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           {categories[activeCategory].map((item, index) => (
-            <div key={index} className="group cursor-pointer">
-              <div className="relative mb-4 sm:mb-6 rounded-2xl sm:rounded-3xl overflow-hidden bg-secondary aspect-square">
-                {item.badge && (
-                  <div className="absolute top-3 sm:top-4 left-3 sm:left-4 z-10">
-                    <span className="bg-hero-lime text-foreground px-3 sm:px-4 py-1 rounded-full text-xs uppercase tracking-wide font-medium">
-                      {item.badge}
-                    </span>
-                  </div>
-                )}
-                <img
-                  src={item.image}
-                  alt={item.name}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
+            <Link to="/order" key={index}>
+              <div className="group cursor-pointer">
+                <div className="relative mb-4 sm:mb-6 rounded-2xl sm:rounded-3xl overflow-hidden bg-secondary aspect-square">
+                  {item.badge && (
+                    <div className="absolute top-3 sm:top-4 left-3 sm:left-4 z-10">
+                      <span className="bg-hero-lime text-foreground px-3 sm:px-4 py-1 rounded-full text-xs uppercase tracking-wide font-medium">
+                        {item.badge}
+                      </span>
+                    </div>
+                  )}
+                  <img
+                    src={item.image}
+                    alt={item.name}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
+                <h3 className="text-lg sm:text-xl font-light tracking-wide mb-2 sm:mb-3 uppercase">
+                  {item.name}
+                </h3>
+                <p className="text-muted-foreground text-sm leading-relaxed mb-3 sm:mb-4">
+                  {item.description}
+                </p>
+                <span className="inline-flex items-center gap-2 text-sm hover:gap-3 transition-all">
+                  Order now
+                  <ArrowRight className="w-4 h-4" />
+                </span>
               </div>
-              <h3 className="text-lg sm:text-xl font-light tracking-wide mb-2 sm:mb-3 uppercase">
-                {item.name}
-              </h3>
-              <p className="text-muted-foreground text-sm leading-relaxed mb-3 sm:mb-4">
-                {item.description}
-              </p>
-              <a href="#" className="inline-flex items-center gap-2 text-sm hover:gap-3 transition-all">
-                Order now
-                <ArrowRight className="w-4 h-4" />
-              </a>
-            </div>
+            </Link>
           ))}
         </div>
       </div>

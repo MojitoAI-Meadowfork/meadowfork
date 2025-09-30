@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 
 const Header = () => {
@@ -32,9 +33,11 @@ const Header = () => {
           
           {/* Center Logo */}
           <div className="absolute left-1/2 -translate-x-1/2">
-            <h1 className="text-xl sm:text-2xl font-light tracking-wide text-foreground">
-              meadowfork
-            </h1>
+            <Link to="/">
+              <h1 className="text-xl sm:text-2xl font-light tracking-wide text-foreground">
+                meadowfork
+              </h1>
+            </Link>
           </div>
           
           {/* Desktop Right Nav */}
@@ -42,16 +45,20 @@ const Header = () => {
             <a href="#locations" className="text-xs uppercase tracking-wide hover:opacity-70 transition-opacity">
               LOCATIONS
             </a>
-            <button className="bg-primary text-primary-foreground px-5 py-2 rounded-full text-xs uppercase tracking-wide hover:opacity-90 transition-opacity">
-              ORDER
-            </button>
+            <Link to="/order">
+              <button className="bg-primary text-primary-foreground px-5 py-2 rounded-full text-xs uppercase tracking-wide hover:opacity-90 transition-opacity">
+                ORDER
+              </button>
+            </Link>
           </div>
 
           {/* Mobile: Just ORDER button on right */}
           <div className="lg:hidden">
-            <button className="bg-primary text-primary-foreground px-4 py-1.5 rounded-full text-xs uppercase tracking-wide hover:opacity-90 transition-opacity">
-              ORDER
-            </button>
+            <Link to="/order">
+              <button className="bg-primary text-primary-foreground px-4 py-1.5 rounded-full text-xs uppercase tracking-wide hover:opacity-90 transition-opacity">
+                ORDER
+              </button>
+            </Link>
           </div>
         </nav>
 
