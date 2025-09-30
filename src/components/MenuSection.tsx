@@ -1,27 +1,33 @@
 import { useState } from 'react';
 import { ArrowRight } from 'lucide-react';
-import saladKale from '@/assets/salad-kale-caesar.jpg';
-import saladGuac from '@/assets/salad-guacamole-greens.jpg';
-import saladBuffalo from '@/assets/salad-buffalo-chicken.jpg';
+import saladSpringMeadow from '@/assets/salad-spring-meadow.jpg';
+import saladValleyVerde from '@/assets/salad-valley-verde.jpg';
+import saladPrairieSpice from '@/assets/salad-prairie-spice.jpg';
+import bowlAutumnGrain from '@/assets/bowl-autumn-grain.jpg';
+import bowlSunriseRice from '@/assets/bowl-sunrise-rice.jpg';
+import bowlGardenQuinoa from '@/assets/bowl-garden-quinoa.jpg';
+import sideSeasonalRoots from '@/assets/side-seasonal-roots.jpg';
+import sideHerbedGrains from '@/assets/side-herbed-grains.jpg';
+import sideCrispyChips from '@/assets/side-crispy-chips.jpg';
 
 const categories = {
   greens: [
     {
       name: 'SPRING MEADOW',
       description: 'Herb-crusted chicken, cherry tomatoes, aged cheddar crisps, mixed greens, arugula, lemon herb vinaigrette',
-      image: saladKale,
+      image: saladSpringMeadow,
       badge: null
     },
     {
       name: 'VALLEY VERDE',
       description: 'Grilled chicken, fresh avocado, heirloom tomatoes, crispy tortilla strips, spring mix, butter lettuce, citrus lime dressing',
-      image: saladGuac,
+      image: saladValleyVerde,
       badge: null
     },
     {
       name: 'PRAIRIE SPICE',
       description: 'Cajun chicken, crispy onions, rainbow carrots, fresh herbs, feta crumbles, toasted seeds, mixed greens, creamy ranch',
-      image: saladBuffalo,
+      image: saladPrairieSpice,
       badge: 'ONLINE ONLY'
     }
   ],
@@ -29,19 +35,19 @@ const categories = {
     {
       name: 'AUTUMN GRAIN',
       description: 'Warm farro, roasted butternut squash, herb chicken, cranberries, pecans, baby spinach, maple balsamic',
-      image: saladKale,
+      image: bowlAutumnGrain,
       badge: null
     },
     {
       name: 'SUNRISE RICE',
       description: 'Jasmine rice, citrus chicken, edamame, toasted sesame, green onions, crispy cabbage, ginger soy glaze',
-      image: saladGuac,
+      image: bowlSunriseRice,
       badge: 'NEW'
     },
     {
       name: 'GARDEN QUINOA',
       description: 'Tri-color quinoa, roasted vegetables, grilled chicken, fresh basil, pine nuts, sun-dried tomato vinaigrette',
-      image: saladBuffalo,
+      image: bowlGardenQuinoa,
       badge: null
     }
   ],
@@ -49,19 +55,19 @@ const categories = {
     {
       name: 'SEASONAL ROOTS',
       description: 'Daily selection of farm-fresh roasted root vegetables with herbs',
-      image: saladKale,
+      image: sideSeasonalRoots,
       badge: null
     },
     {
       name: 'HERBED GRAINS',
       description: 'Warm ancient grains medley with fresh herbs and olive oil',
-      image: saladGuac,
+      image: sideHerbedGrains,
       badge: null
     },
     {
       name: 'CRISPY CHIPS',
       description: 'House-made vegetable chips with sea salt',
-      image: saladBuffalo,
+      image: sideCrispyChips,
       badge: null
     }
   ]

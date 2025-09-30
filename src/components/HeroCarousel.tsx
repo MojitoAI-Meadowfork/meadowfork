@@ -66,7 +66,7 @@ const HeroCarousel = () => {
         </button>
       </div>
 
-      <div className="absolute top-24 sm:top-28 right-4 sm:right-8 z-10 flex gap-2 sm:gap-3">
+      <div className="absolute top-16 sm:top-20 right-4 sm:right-8 z-10 flex gap-2 sm:gap-3">
         <button
           onClick={prevSlide}
           className="bg-hero-lime hover:opacity-90 transition-opacity p-2 sm:p-3 rounded-full"
