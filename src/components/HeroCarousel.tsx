@@ -7,20 +7,20 @@ import heroSalad3 from '@/assets/hero-salad-3.jpg';
 const slides = [
   {
     image: heroSalad1,
-    tag: 'AN AUTUMN REMIX',
-    title: 'Autumn Caesar',
+    tag: 'A SEASONAL FAVORITE',
+    title: 'Golden Harvest',
     cta: 'ORDER NOW'
   },
   {
     image: heroSalad2,
-    tag: 'SPRING SPECIAL',
-    title: 'Garden Fresh',
+    tag: 'FRESH FROM THE FIELD',
+    title: 'Meadow Mix',
     cta: 'ORDER NOW'
   },
   {
     image: heroSalad3,
-    tag: 'CHEF\'S CHOICE',
-    title: 'Harvest Bowl',
+    tag: 'CHEF\'S SPECIAL',
+    title: 'Sunset Bowl',
     cta: 'ORDER NOW'
   }
 ];
@@ -54,32 +54,32 @@ const HeroCarousel = () => {
         </div>
       ))}
 
-      <div className="absolute bottom-20 left-12 z-10 text-white">
-        <p className="text-sm tracking-widest mb-2 uppercase">
+      <div className="absolute bottom-12 sm:bottom-20 left-6 sm:left-12 z-10 text-white px-4 sm:px-0">
+        <p className="text-xs sm:text-sm tracking-widest mb-2 uppercase">
           {slides[currentSlide].tag}
         </p>
-        <h2 className="text-7xl font-light mb-8 tracking-tight">
+        <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light mb-6 sm:mb-8 tracking-tight">
           {slides[currentSlide].title}
         </h2>
-        <button className="bg-hero-lime text-foreground px-10 py-3 rounded-full text-sm tracking-wide hover:opacity-90 transition-opacity">
+        <button className="bg-hero-lime text-foreground px-8 sm:px-10 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm uppercase tracking-wide hover:opacity-90 transition-opacity">
           {slides[currentSlide].cta}
         </button>
       </div>
 
-      <div className="absolute top-32 right-8 z-10 flex gap-3">
+      <div className="absolute top-24 sm:top-28 right-4 sm:right-8 z-10 flex gap-2 sm:gap-3">
         <button
           onClick={prevSlide}
-          className="bg-hero-lime hover:opacity-90 transition-opacity p-3 rounded-full"
+          className="bg-hero-lime hover:opacity-90 transition-opacity p-2 sm:p-3 rounded-full"
           aria-label="Previous slide"
         >
-          <ChevronLeft className="w-6 h-6 text-foreground" />
+          <ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6 text-foreground" />
         </button>
         <button
           onClick={nextSlide}
-          className="bg-hero-lime hover:opacity-90 transition-opacity p-3 rounded-full"
+          className="bg-hero-lime hover:opacity-90 transition-opacity p-2 sm:p-3 rounded-full"
           aria-label="Next slide"
         >
-          <ChevronRight className="w-6 h-6 text-foreground" />
+          <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6 text-foreground" />
         </button>
       </div>
     </section>
